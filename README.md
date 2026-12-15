@@ -9,6 +9,6 @@
 │   ├── corn yield graph.py    # Choropleth map of mean Iowa county corn yield (fig1_iowa_county_yield.png)
 │   └── output graph.py        # Model comparison bar charts for RMSE and R² (fig2_model_comparison.png)
 ├── Data/                      # Raw inputs, GeoPackage county boundaries, and merged panel CSVs
-├── Paper/                     # IEEE conference manuscript (.tex) and generated figures
+├── Paper/                     # Paper and generated figures (PDF)
 ├── README.md
 └── requirements.txt
